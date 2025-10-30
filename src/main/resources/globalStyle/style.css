@@ -1,0 +1,175 @@
+
+
+
+
+/* ========================================== FUNDO GLOBAL ================================================================================== */
+/* .root: estilos aplicados a todo o aplicativo */
+.root {
+  -fx-font-family: "Verdana", sans-serif;       /* define a família de fontes padrão      ou   -fx-font-family: "Segoe UI", sans-serif;*/
+  -fx-background-color: #424242;                /* (🌼 Mel Suave  Pólen Claro) é excelente para fundo de tela background */
+}
+
+
+/* =================================== MENU LATERAL ================================================================================== */
+/* .area-padrao: container do menu lateral */
+.area-padrao {
+
+  -fx-background-color: linear-gradient(to bottom, #000000, #000000);				 /* O degradê no menu lateral já está no formato correto */
+  -fx-effect: dropshadow(three-pass-box, rgb(63, 45, 45), 10, 0, 0, 2);
+  -fx-border-color: transparent;   													 /* Sem borda visível */
+  -fx-border-width: 0;            													 /* Largura da borda zero */
+  -fx-border-radius: 0px;                       									 /* cantos retos (sem arredondamento) */
+  -fx-background-radius: 0px;                     									 /* cantos retos no fundo */
+  -fx-padding: 0 10 10 10;												            /* top right bottom left */
+  -fx-pref-height: Infinity;                    								     /* ocupa toda a altura disponível */
+}
+
+
+
+/* =================================== CABEÇALHO =============================================================================== */
+			/* ==== CABEÇALHO (melhorias visuais) ==== */
+			.cabecalho {
+			  -fx-background-color: linear-gradient(to right, #000000, #000000);
+			  -fx-padding: 12 16;
+			  -fx-border-width: 0;  /* Remove bordas */
+			  -fx-border-color: transparent;
+			}
+
+			.branco {
+				-fx-text-fill: #ffffff;
+				-fx-font-size: 18px;
+				-fx-font-weight: bold;
+			}
+
+			.label.titulo-principal {
+			    -fx-font-family: "Segoe UI", sans-serif;
+			    -fx-font-size: 40px;
+			    -fx-font-weight: bold;
+			    -fx-text-fill: #ffffff;
+				-fx-effect: dropshadow( one-pass-box , rgb(255, 255, 255) , 4, 0.0 , 0 , 0 ); /* ==== Efeito “neon” (Brilho)==== */
+
+			}
+
+			.relogio-label {
+			    -fx-font-size: 16pt;        /* Fonte maior para o relógio */
+			    -fx-text-fill: #000000;
+			    -fx-font-family: "Consolas", "Courier New", monospace;
+			    -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.3) , 2, 0.0 , 1, 1 );
+			}
+
+			.estacao-label {
+			    -fx-font-size: 12pt;        /* Fonte um pouco menor */
+			    -fx-text-fill: #000000;     /* Marrom Claro (mais suave) */
+			    -fx-font-style: italic;     /* Itálico para um toque leve */
+			    -fx-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+			}
+
+			.font-Icon-Relogio {
+			    -fx-icon-size: 20px;
+			    -fx-fill: #000000;
+			}
+
+
+			/* Nome do usuário */
+			.nome-usuario {
+			    -fx-font-size: 20px;
+			    -fx-font-weight: bold;
+			    -fx-text-fill: #ffffff;
+			    -fx-padding: 0 5 0 0; /* espaçamento à direita para separar da imagem */
+			    -fx-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+			}
+
+			/* Estilo da imagem do usuário (ImageView) */
+			.image-view {
+			    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);
+			    -fx-background-radius: 20px; /* bordas arredondadas */
+			    -fx-cursor: hand;
+			}
+
+			/* Botão de pesquisa */
+			.botao-pesquisa {
+			    /* Herdar o estilo base dos botões */
+			    -fx-background-color: transparent; /* fundo transparente, para não ficar igual aos botões "normais" */
+			    -fx-padding: 5; /* padding igual aos outros botões (ajuste conforme o seu) */
+			    -fx-cursor: hand;
+			    -fx-border-color: transparent;
+			    -fx-effect: none;
+
+			    /* Se quiser, ajuste a largura e altura para ficar igual aos outros botões */
+			    -fx-min-width: 40px;
+			    -fx-min-height: 40px;
+			    -fx-alignment: center;
+			}
+
+			.font-Icon {
+			    -fx-font-size: 70px; /* Ajuste conforme o tamanho dos seus ícones nos botões */
+			    -fx-fill: #ffffff; /* Cor padrão dos ícones */
+			}
+
+			/* Efeito hover no botão */
+			.botao-pesquisa:hover {
+					-fx-background-color: rgba(255, 255, 255, 0.08);
+					-fx-text-fill: #FFD600;
+			}
+
+
+
+/* ======================================== Campos de texto ======================================================================== */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #ffffff;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 6;
+}
+.text-field:focused {
+    -fx-border-color: #FFD600;
+}
+
+
+/* ========================================== BOTÕES ================================================================================  */
+/* .button: estilo base para botões  aparência padrão dos botões DO MENU  */
+.button {
+
+	    -fx-background-color: transparent;
+	    -fx-text-fill: #ffffffcc;
+	    -fx-font-size: 18px;
+	    -fx-font-weight: normal;
+	    -fx-alignment: CENTER_LEFT;
+	    -fx-padding: 8 16 8 12;
+  		-fx-cursor: hand;                                 /* cursor “mãozinha” no hover */
+  		-fx-graphic-text-gap: 18px; 					  /* espaço maior entre ícone e texto */
+}
+
+
+/* .button:hover: estado ao passar o mouse */
+.button:hover {                                   /* hover sobre botões */
+	-fx-background-color: rgba(255, 255, 255, 0.08);
+	-fx-text-fill: #ff0000;
+}
+
+
+.font-Icon {
+    -fx-icon-size: 18px;
+    -fx-fill: #ffffff;
+}
+
+/* Ícone quando o botão está com hover */
+.button:hover .font-Icon {
+    -fx-fill: 	#ff0000; /* mesma cor do texto no hover */
+}
+
+
+/* .button: estilo base para botões  aparência padrão dos botões DO BODY */
+.button02 {
+
+	    -fx-background-color: transparent;
+	    -fx-text-fill: #ffffff;
+	    -fx-font-size: 14px;
+	    -fx-font-weight: normal;
+	    -fx-alignment: CENTER_LEFT;
+	    -fx-padding: 8 16 8 12;
+  		-fx-cursor: hand;                                 /* cursor “mãozinha” no hover */
+  		-fx-graphic-text-gap: 12px; 					  /* espaço maior entre ícone e texto */
+}
+
